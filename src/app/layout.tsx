@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   authors: [{ name: siteConfig.name }],
   creator: siteConfig.name,
   metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL || "https://muhammad-usman-tahir.vercel.app"
+    process.env.NEXT_PUBLIC_SITE_URL || "https://usman-portfolio-tau-teal.vercel.app"
   ),
   openGraph: {
     type: "website",

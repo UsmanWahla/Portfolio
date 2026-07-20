@@ -15,7 +15,7 @@ export const siteConfig = {
   title: "Full Stack Developer",
   description:
     "I build scalable mobile applications, backend APIs, and Shopify solutions that solve real-world business problems.",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://muhammad-usman-tahir.vercel.app",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://usman-portfolio-tau-teal.vercel.app",
   ogImage: "/opengraph-image",
   profileImage: "/profile.png",
   githubUsername: process.env.NEXT_PUBLIC_GITHUB_USERNAME || "UsmanWahla",

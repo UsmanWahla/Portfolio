@@ -106,13 +106,6 @@ body {
   border-radius: 3px;
 }
 
-/* Hide custom cursor on touch devices */
-@media (pointer: coarse) {
-  .custom-cursor {
-    display: none !important;
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
