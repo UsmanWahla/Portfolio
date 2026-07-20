@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { GitBranch, Link2, Mail, Heart } from "lucide-react";
+import { GitBranch, Link2, Mail } from "lucide-react";
 import { siteConfig, socialLinks } from "@/lib/data/portfolio";
 
 const iconMap: Record<string, React.ReactNode> = {
@@ -15,12 +15,6 @@ export function Footer() {
     <footer className="border-t border-border py-8">
       <div className="container-custom px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row items-center justify-between gap-4">
-          <p className="text-sm text-muted flex items-center gap-1">
-            Made with{" "}
-            <Heart size={14} className="text-red-400 fill-red-400" /> using
-            Next.js
-          </p>
-
           <p className="text-sm text-muted">
             {siteConfig.name} &copy; {new Date().getFullYear()}
           </p>
